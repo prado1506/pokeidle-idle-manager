@@ -10,6 +10,10 @@
 </p>
 
 <p align="center">
+  <sub>Procurando um <b>deck</b> para o <b>PokeIdle</b>? O <b>Idle Manager</b> (IdleManager) é o deck e gerenciador de contas do pokeidle.io: idle deck, bot e painel no Windows, na Microsoft Store e no navegador.</sub>
+</p>
+
+<p align="center">
   <a href="https://github.com/prado1506/pokeidle-idle-manager/releases/latest"><img alt="Baixar para Windows" src="https://img.shields.io/github/v/release/prado1506/pokeidle-idle-manager?label=Baixar%20para%20Windows&style=for-the-badge&color=8b5cf6"></a>
   <a href="https://apps.microsoft.com/detail/9MSQ0ZN24P58"><img alt="Microsoft Store" src="https://img.shields.io/badge/Microsoft%20Store-Idle%20Manager-0078d4?style=for-the-badge&logo=microsoft"></a>
   <a href="https://painel.idlemanager.com/#cadastro"><img alt="Painel online" src="https://img.shields.io/badge/Painel%20online-sem%20instalar-22c55e?style=for-the-badge"></a>
